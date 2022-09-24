@@ -10,4 +10,4 @@
 ## Semana 1: 
 
 ### Se comparte disponibilidad horaria para coordinar reuniones de equipo
-### Creación de un canal en Discord para usar las posibilidades que brinda esta herramienta a fin de facilitar la comunicación de una formas ordenada y mas eficiente que en WhatsApp
+### Creación de un canal en Discord para usar las posibilidades que brinda esta herramienta a fin de facilitar la comunicación de una forma ordenada y mas eficiente que en WhatsApp
