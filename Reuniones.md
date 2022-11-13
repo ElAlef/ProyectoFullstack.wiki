@@ -40,6 +40,10 @@ Se realizaron distintas páginas del mismo proyecto con funcionalidades diferent
 # Reunión 10/11/2022. Hora: 20:00 a 22:00 hs.
 Vía [meet ](https://meet.google.com/)
 
-Se hizo revisión de proyecto FullStack.
+Se hizo revisión del avance de proyecto
+Se identicaron tareas abiertas por realizar
+Se hizo lectura y prueba de CRUD
+Se intercambiaron ideas sobre desarrollo de Proyecto Integrador para CMS, en Wordpress
+Se acordó la realización de video para entrega de trabajo final
 Se organizó la forma de hacer video solicitado para presentación de proyecto.
 Se hizo revisión de avance de proyecto portfolio grupal en Wordpress
