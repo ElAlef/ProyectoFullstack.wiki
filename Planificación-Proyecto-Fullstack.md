@@ -37,7 +37,10 @@ Otros recursos para la gestión AGILE https://www.zoho.com/es-xl/sprints/
 
 
 # Sprint 0
+
 **Fecha Inicio = 17/09/2022 - Fecha de Fin = 03/10/2022**
+
+
 Se entabla comunicación grupal para definir metodología ágil de trabajo. 
 Se acuerda con el grupo primera reunión 10 de septiembre vía [meet ](https://meet.google.com/)
 Se comparte disponibilidad horaria para coordinar reuniones de equipo.
@@ -59,7 +62,8 @@ Forma de trabajo: de manera conjunta, realizando aportes por Discord de manera d
 ## Cierre de Sprint 0: 3 de octubre de 2022
 
 # Sprint 1
-Fecha Inicio = 03/10/2022 - Fecha de Fin = 17/10/2022
+
+**Fecha Inicio = 03/10/2022 - Fecha de Fin = 17/10/2022 **
 
 _Frontend _
 
