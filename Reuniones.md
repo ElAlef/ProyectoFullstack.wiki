@@ -1,4 +1,4 @@
-# Reunión día: 10/09/2022. Hora 20:00 a 22:00 hs.
+# Reunión 10/09/2022. Hora 20:00 a 22:00 hs.
 Vía [meet ](https://meet.google.com/)
 
 Se comparte disponibilidad horaria para coordinar reuniones de equipo.
@@ -6,7 +6,7 @@ Creación de un canal en Discord para usar las posibilidades que brinda esta her
 Cada participante trabaja de forma particular con el documento Standard IEEE 830, para luego compartir perspectivas y aunar criterios generales.
 Se definen roles en reunión de equipo.
 
-# Reunión día: 21/09/2022. Hora: 20:00 a 22:00 hs. 
+# Reunión 21/09/2022. Hora: 20:00 a 22:00 hs. 
 Vía [meet ](https://meet.google.com/)
 
 Se dejó en claro conceptos y se distribuyeron tareas a realizar en el plazo de tiempo del Sprint 0. -Requerimientos del Formulario IEEE 830 -Ciclo de vida del software -US -TK -Definición de tareas en las ediciones.
@@ -15,7 +15,7 @@ Se realiza puesta en común respecto a la devolución correspondiente al Sprint 
 Se redistribuyen tareas pendientes.
 En esta Reunión se tratan los siguientes items: Necesidad de implementar Abstracción y Modularización en MVC en el proyecto- incorporación del lenguaje JS-actualización de Wiki, Issues, etc.-Revisión del mapa de sitio-frontend-
 
-# Reunión día:15/10/2022 Hora: 20:00 a 22:00 hs. 
+# Reunión 15/10/2022 Hora: 20:00 a 22:00 hs. 
 Vía [meet ](https://meet.google.com/)
 
 Se reorganiza y designan las tareas pendientes a realizar: #US03-: Eric y Mati-- #US05: Vero y Ale--   #US08 y #US07: Félix--Issue/Wiki: Nati--
