@@ -1,5 +1,6 @@
 
 # Sprint 0-Se entabla comunicación grupal para definir metodología ágil de trabajo. 
+**Fecha Inicio = 17/09/2022 - Fecha de Fin = 03/10/2022**
 Se acuerda con el grupo primera reunión 10 de septiembre vía [meet ](https://meet.google.com/)
 Se comparte disponibilidad horaria para coordinar reuniones de equipo.
 Creación de un canal en Discord para usar las posibilidades que brinda esta herramienta a fin de facilitar la comunicación de una forma ordenada y mas eficiente que en WhatsApp.
