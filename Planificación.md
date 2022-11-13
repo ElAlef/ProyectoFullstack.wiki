@@ -19,7 +19,7 @@ ejemplos de requerimientos y de historias de usuario.
 redacción de historia de usuario disparadora. Compromisos: pensar requerimientos e historias de usuarios a partir del material teórico y completar formulario compartido por Yami en wsp, pensar y proponer nombre de proyecto y nombre de la empresa desarrolladora, reunirnos nuevamente el viernes para elegir las mejores ideas que se propongan en el formulario , definir mapa del sitio a partir de los requerimientos elegidos y revisar que faltaría para completar el sprint0 Link de documento para completar https://docs.google.com/document/d/1th49Lduqy9itYPOT6B7EbtuKwVvsYjj9hwfJkcaSNqg/edit?usp=drivesdk
 
 
-Forma de trabajo: de manera conjunta, realizando aportes por Discord de manera diaria.
+Forma de trabajo: de manera conjunta, realizando aportes por Discord de manera diaria. El Scrum Master consultó a cada uno de los integrantes que tareas realizaron, cuales tareas realizaron y frecuentemente fueron los obstáculos con los que se encontraron en dicha actividad. Como así también el contacto diario fue por medio de WhatsApp donde se plantearon los obstáculos/dificultades con más detalles. También estableció plazo para la realización de las tareas. 
 
 ## Cierre de Sprint 0: 3 de octubre de 2022
 
