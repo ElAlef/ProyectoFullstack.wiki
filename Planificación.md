@@ -25,13 +25,16 @@ Forma de trabajo: de manera conjunta, realizando aportes por Discord de manera d
 
 # Sprint 1- Tercera Reunión 26 de octubre: Se realiza puesta en común respecto a la devolución correspondiente al Sprint 0. 
 Se redistribuyen tareas pendientes.
-En esta Reunión se tratan los siguientes items: Necesidad de implementar MVC en el proyecto- incorporación del lenguaje JS-actualización de Wiki, Issues, etc.-Revisión del mapa de sitio-frontend-
+En esta Reunión se tratan los siguientes items: Necesidad de implementar Abstracción y Modularización en MVC en el proyecto- incorporación del lenguaje JS-actualización de Wiki, Issues, etc.-Revisión del mapa de sitio-frontend-
 
 Se reorganiza y designan las tareas pendientes a realizar: #US03-: Eric y Mati-- #US05: Vero y Ale--   #US08 y #US07: Félix--Issue/Wiki: Nati--
 Se acuerda también la participación y colaboración en el grupo.
 Se sigue trabajando en Discord, diariamente donde cada integrante realiza aporte individuales. 
 
 #Cuarta reunió 13 de noviembre
-pendientes de realización. Video. WordPress, etc. 
+Se realizaron distintas páginas del mismo proyecto con funcionalidades diferentes. Se aplicó HTML, CSS, Bootstrap, Responsive. Se configuraron las vistas para que sea navegable Se realizó el modelado de BD y DER. Se realizaron la Modularización y abstracción, creando las siguientes carpetas: Vistas, Modelos y Controladores. Modificaciones en GitHub, y se reorganizaron los archivos. Luego fueron subidos nuevamente por todos los integrantes.
+
+Pendientes de realización. Video. WordPress, etc. 
+
 
 ## Cierre Sprint 1: 14 de Noviembre 
