@@ -8,10 +8,6 @@ Se definen roles en reunión de equipo.
 #Se realizó una segunda reunión el 21 de septiembre 2022.
 Se dejó en claro conceptos y se distribuyeron tareas a realizar en el plazo de tiempo del Sprint 0. -Requerimientos del Formulario IEEE 830 -Ciclo de vida del software -US -TK -Definición de tareas en las ediciones.
 
-Ideas sobre el formulario IEEE Buenas tardes, comparto un documento con algunas ideas para completar el IEEE. Deberíamos acordar criterios generales antes del cierre de Sprint (1/10) https://docs.google.com/document/d/15otaRQv__IM7sjbsKshQIsO4AS_f37tcw-TWPCNmgoc/edit?usp=sharing Vero
-
-Resumen de reunión del 28/9. (León, Yami, Eric y Vero) :
-
 Revisión de consignas del sprint0.
 Revisión de nuevo material sobre formulario IEEE
 decisiones en torno a quien estará dirigida la aplicación web (cliente), considerando que sea para una única institución de salud
