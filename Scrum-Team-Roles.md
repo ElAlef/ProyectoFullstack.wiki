@@ -1,5 +1,5 @@
 # Benítez Alejandro
-Rol: Administrador / Desarrollador
+Rol: Scrum Master
 Responsabilidades: Organización, gestión, desarrollo y mantenimiento del 
 software.
 información de contacto: alebenitez.89@gmail.com
