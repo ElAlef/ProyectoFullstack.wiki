@@ -1,5 +1,5 @@
 # SPRINT 0
-## REUNIONES
+## REUNIONES 2023
 Se realizaron dos reuniones grupales mediante la plataforma meeting, las fechas y horarios en las que se realizaron fueron:
 *16/04/2023, de 18:00 a 19:30 hs.
 *22/04/2023, de 18:00 a 19:30 hs.
