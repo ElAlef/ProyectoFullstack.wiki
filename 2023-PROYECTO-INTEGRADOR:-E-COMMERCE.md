@@ -8,7 +8,7 @@ Se realizaron dos reuniones grupales mediante la plataforma meeting, las fechas 
 Comunicacion fluida a través de DISCORD, grupo de WhatsApp 
 
 ## PRINCIPALES ITEMS ABORDADOS
-Propuestas de ideas de e-commerce para implementación en el Turnero Web Medico.
+Propuestas de ideas de e-commerce para implementación en el Turnero Web Medico (Brainstorming). Planeamiento de temas estructurales del proyecto, tanto en lo creativo como en lo técnico.
 Maquetado y diagramación de sitio (pasarela de pagos, formas de pago, pago seguro, etc...)
 Incorporación de nuevos lenguajes de programación (ej. Angular, Django)
 Actualización y revisión de documentación 
