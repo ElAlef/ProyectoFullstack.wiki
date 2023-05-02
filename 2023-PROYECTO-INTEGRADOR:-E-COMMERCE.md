@@ -17,3 +17,16 @@ Actualización y revisión de documentación
 ## ROLES
 Se designan tareas y roles para comenzar a trabajar en la actualización de la pagina web y la incorporación del e-commerce.
 
+# Sprint 01
+## Reuniones
+### 25/04/2023, de 18:00 a 19:00 hs
+## COMUNICACION
+Comunicacion fluida a través de DISCORD, grupo de WhatsApp 
+
+## PRINCIPALES ITEMS ABORDADOS SPRINT 01
+Se acordó borrar las ramas del año pasado.
+Cada uno deberá posicionarse en la rama E-comnerce-Desarrollo y de ahí crear su rama para ir trabajando
+El proyecto de Angular ya está creado. 
+Alejandro realizará el diseño de los componentes según el proyecto anterior
+Se asignará quién hace cada tarea dentro  del trabajo
+Cada uno subirá un componente hasta el 1 de mayo, luego se reasignaran las tareas de quienes no hayan participado
