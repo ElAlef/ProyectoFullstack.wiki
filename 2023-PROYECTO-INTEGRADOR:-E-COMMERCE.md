@@ -25,8 +25,8 @@ Comunicacion fluida a través de DISCORD, grupo de WhatsApp
 
 ## PRINCIPALES ITEMS ABORDADOS SPRINT 01
 Se acordó borrar las ramas del año pasado.
-Cada uno deberá posicionarse en la rama E-comnerce-Desarrollo y de ahí crear su rama para ir trabajando
+Cada uno deberá posicionarse en la rama E-comnerce-Desarrollo y de ahí crear su rama para ir trabajando de forma individual.
 El proyecto de Angular ya está creado. 
-Alejandro realizará el diseño de los componentes según el proyecto anterior
-Se asignará quién hace cada tarea dentro  del trabajo
-Cada uno subirá un componente hasta el 1 de mayo, luego se reasignaran las tareas de quienes no hayan participado
+Alejandro realizará el diseño de los componentes según el proyecto anterior.
+Se asignará quién hace cada tarea dentro  del trabajo.
+Cada uno subirá un componente hasta el 1 de mayo, luego se reasignaran las tareas de quienes no hayan participado.
