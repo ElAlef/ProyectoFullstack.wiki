@@ -24,9 +24,12 @@ Se designan tareas y roles para comenzar a trabajar en la actualización de la p
 Comunicacion fluida a través de DISCORD, grupo de WhatsApp 
 
 ## PRINCIPALES ITEMS ABORDADOS SPRINT 01
-Se acordó borrar las ramas del año pasado.
+Se acordó borrar las ramas del año 2022.
 Cada uno deberá posicionarse en la rama E-comnerce-Desarrollo y de ahí crear su rama para ir trabajando de forma individual.
 El proyecto de Angular ya está creado. 
 Alejandro realizará el diseño de los componentes según el proyecto anterior.
 Se asignará quién hace cada tarea dentro  del trabajo.
 Cada uno subirá un componente hasta el 1 de mayo, luego se reasignaran las tareas de quienes no hayan participado.
+Planteamos la necesidad de que todos tengan instalada la última versión de nodejs, typescript y angular para avanzar en el desarrollo. 
+De acuerdo a esto y las historias de usuarios planteadas vamos a definir las tareas.
+
