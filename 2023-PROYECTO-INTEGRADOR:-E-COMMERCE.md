@@ -38,7 +38,7 @@ De acuerdo a esto y las historias de usuarios planteadas vamos a definir las tar
 
 El Sprint 02 se organizo a lo largo de 3 reuniones:
 
-## Primera Reunión:
+## Primera Reunión
 ### Fecha: 13/05/2023
 Se reorganiza el [equipo de trabajo](https://github.com/ElAlef/ProyectoFullstack/wiki/Scrum-Team-2023), de común acuerdo entre los integrantes activos.
 Subir proyecto Django al repositorio remoto.
@@ -47,12 +47,12 @@ Dejar registro en la Wiki del proyecto
 Revisar historias de usuario
 Comunicacion fluida a través de Discord y WhatsApp 
 
-## Segunda Reunión:
+## Segunda Reunión
 ### Fecha: 17/05/2023
 Se verifica la conexión del proyecto con Django.
 Se revisa el diagrama relacional de la base de datos y se establecen nuevas funcionalidades, con Django. 
 
-## Tercera Reunión: 
+## Tercera Reunión
 Fecha: 20/05/2023
 Se revisan y acuerdan cambios y actualizaciones a subir en la rama principal del repositorio remoto. 
 
