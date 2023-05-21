@@ -1,8 +1,8 @@
 # SPRINT 0
-## REUNIONES ABRIL 2023
+## REUNIONES
 Se realizaron dos reuniones grupales mediante la plataforma meeting, las fechas y horarios en las que se realizaron fueron:
-### 16/04/2023, de 18:00 a 19:30 hs.
-### 22/04/2023, de 18:00 a 19:30 hs.
+### Fecha: 16/04/2023, de 18:00 a 19:30 hs.
+### Fecha: 22/04/2023, de 18:00 a 19:30 hs.
 
 
 ## COMUNICACION
@@ -18,8 +18,8 @@ Actualización y revisión de documentación
 Se designan tareas y roles para comenzar a trabajar en la actualización de la pagina web y la incorporación del e-commerce.
 
 # SPRINT 01
-## REUNIONES ABRIL 2023
-### 25/04/2023, de 18:00 a 19:00 hs
+## REUNIONES
+### Fecha: 25/04/2023, de 18:00 a 19:00 hs
 ## COMUNICACION
 Comunicacion fluida a través de DISCORD, grupo de WhatsApp 
 
@@ -39,7 +39,7 @@ De acuerdo a esto y las historias de usuarios planteadas vamos a definir las tar
 El Sprint 02 se organizo a lo largo de 3 reuniones:
 
 ## Primera Reunión:
-Fecha: 13/05/2023
+### Fecha: 13/05/2023
 Se reorganiza el [equipo de trabajo](https://github.com/ElAlef/ProyectoFullstack/wiki/Scrum-Team-2023), de común acuerdo entre los integrantes activos.
 Subir proyecto Django al repositorio remoto.
 Dividir tarea front - back end
@@ -48,9 +48,9 @@ Revisar historias de usuario
 Comunicacion fluida a través de Discord y WhatsApp 
 
 ## Segunda Reunión:
-Fecha: 17/05/2023
+### Fecha: 17/05/2023
 Se verifica la conexión del proyecto con Django.
-Se revisa el diagrama relacional de la base de datos y se establecen nuevas funcionalidades. 
+Se revisa el diagrama relacional de la base de datos y se establecen nuevas funcionalidades, con Django. 
 
 ## Tercera Reunión: 
 Fecha: 20/05/2023
