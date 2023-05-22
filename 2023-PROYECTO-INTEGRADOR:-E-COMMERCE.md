@@ -35,11 +35,21 @@ De acuerdo a esto y las historias de usuarios planteadas vamos a definir las tar
 
 
 # SPRINT 02
+## Requerimientos
+### Frontend 
+Construir un frontend dinámico. Por ello, se requiere crear servicios que provean los datos a los componentes. Para lograrlo, los servicios deben  consumir una API Rest de prueba (Ej. https://www.npmjs.com/package/json-server).
+Crear servicios que consuman un API Rest de prueba. Para realizar las peticiones http, utilizar el servicio de HttpClient. 
+Inyectar a los componentes los correspondientes servicios a fin de que los componentes puedan acceder a los datos y mostrarlos en pantalla. Incluye enlace de datos (Data binding).
+Incorporar la programación reactiva (asincrónica) mediante observables para la comunicación entre servicios y componentes.
+### Backend
+Establecer el modelo de base de datos del primer sprint en Django usando clases.
+Establecer el sistema de usuarios en Django-Admin (registro, login y roles)
+Crear un ABM (CRUD) de productos/servicios utilizando el panel de control de Dj
 
+## Planning 
 El Sprint 02 se organizo a lo largo de 3 reuniones:
-
-## Primera Reunión
-### Fecha: 13/05/2023
+###  Primera Reunión
+Fecha: 13/05/2023
 Se reorganiza el [equipo de trabajo](https://github.com/ElAlef/ProyectoFullstack/wiki/Scrum-Team-2023), de común acuerdo entre los integrantes activos.
 Subir proyecto Django al repositorio remoto.
 Dividir tarea front - back end
@@ -47,12 +57,12 @@ Dejar registro en la Wiki del proyecto
 Revisar historias de usuario
 Comunicacion fluida a través de Discord y WhatsApp 
 
-## Segunda Reunión
-### Fecha: 17/05/2023
+### Segunda Reunión
+Fecha: 17/05/2023
 Se verifica la conexión del proyecto con Django.
 Se revisa el diagrama relacional de la base de datos y se establecen nuevas funcionalidades, con Django. 
 
-## Tercera Reunión
+### Tercera Reunión
 Fecha: 20/05/2023
 Se revisan y acuerdan cambios y actualizaciones a subir en la rama principal del repositorio remoto. 
 
