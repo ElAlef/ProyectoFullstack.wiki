@@ -1,4 +1,5 @@
 # SPRINT 0
+Fecha Inicio = 10/04/2023 -  Fecha de Fin = 21/04/2023
 ## REUNIONES
 Se realizaron dos reuniones grupales mediante la plataforma meeting, las fechas y horarios en las que se realizaron fueron:
 ### Fecha: 16/04/2023, de 18:00 a 19:30 hs.
@@ -18,6 +19,7 @@ Actualización y revisión de documentación
 Se designan tareas y roles para comenzar a trabajar en la actualización de la pagina web y la incorporación del e-commerce.
 
 # SPRINT 01
+Fecha Inicio = 24/04/2023 -  Fecha de Fin = 07/05/2023
 ## REUNIONES
 ### Fecha: 25/04/2023, de 18:00 a 19:00 hs
 ## COMUNICACION
@@ -35,6 +37,7 @@ De acuerdo a esto y las historias de usuarios planteadas vamos a definir las tar
 
 
 # SPRINT 02
+Fecha Inicio = 08/05/2023 -  Fecha de Fin = 21/05/2023 
 ## Requerimientos
 ### Frontend 
 Construir un frontend dinámico. Por ello, se requiere crear servicios que provean los datos a los componentes. Para lograrlo, los servicios deben  consumir una API Rest de prueba (Ej. https://www.npmjs.com/package/json-server).
@@ -66,4 +69,7 @@ Se revisa el diagrama relacional de la base de datos y se establecen nuevas func
 Fecha: 20/05/2023
 Se revisan y acuerdan cambios y actualizaciones a subir en la rama principal del repositorio remoto. 
 
+#  Sprint 3
+Fecha Inicio = 22/05/2023 -  Fecha de Fin = 04/06/2023 
+## Requerimientos
 
