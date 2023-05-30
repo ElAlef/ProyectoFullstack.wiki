@@ -69,7 +69,7 @@ Se revisa el diagrama relacional de la base de datos y se establecen nuevas func
 Fecha: 20/05/2023
 Se revisan y acuerdan cambios y actualizaciones a subir en la rama principal del repositorio remoto. 
 
-#  Sprint 3
+#  Sprint 03
 Fecha Inicio = 22/05/2023 -  Fecha de Fin = 04/06/2023 
 ## Planning 
 El Sprint 3 se organiza a lo largo de 3 reuniones:
