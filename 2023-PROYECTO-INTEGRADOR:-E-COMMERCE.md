@@ -80,5 +80,5 @@ Transformar la plantilla web estática en HTML (el index.html) y CSS en una SPA 
 Crear los Módulos y componentes (Layouts/Shared y Pages/componentes, por ejemplo) con sus componentes correspondientes por ejemplo HOME, REGISTRO, LOGIN, QUIENES SOMOS, RECORRIDOS. Cada HTML podrá convertirse en un nuevo componente.
 Incorporar la navegabilidad de la aplicación mediante Routing con Angular.
 Actualizar en GitHub
-## ## COMUNICACION
+## COMUNICACION
 Comunicacion fluida a través de DISCORD, grupo de WhatsApp 
