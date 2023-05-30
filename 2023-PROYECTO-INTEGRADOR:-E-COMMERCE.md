@@ -10,10 +10,10 @@ Se realizaron dos reuniones grupales mediante la plataforma meeting, las fechas 
 Comunicacion fluida a través de DISCORD, grupo de WhatsApp 
 
 ## PRINCIPALES ITEMS ABORDADOS
-Propuestas de ideas de e-commerce para implementación en el Turnero Web Medico (Brainstorming). Planeamiento de temas estructurales del proyecto, tanto en lo creativo como en lo técnico.
-Maquetado y diagramación de sitio (pasarela de pagos, formas de pago, pago seguro, etc...)
-Incorporación de nuevos lenguajes de programación (ej. Angular, Django)
-Actualización y revisión de documentación 
+* Propuestas de ideas de e-commerce para implementación en el Turnero Web Medico (Brainstorming). Planeamiento de temas estructurales del proyecto, tanto en lo creativo como en lo técnico.
+* Maquetado y diagramación de sitio (pasarela de pagos, formas de pago, pago seguro, etc...)
+* Incorporación de nuevos lenguajes de programación (ej. Angular, Django)
+* Actualización y revisión de documentación 
 
 ## ROLES
 Se designan tareas y roles para comenzar a trabajar en la actualización de la pagina web y la incorporación del e-commerce.
@@ -26,44 +26,44 @@ Fecha Inicio = 24/04/2023 -  Fecha de Fin = 07/05/2023
 Comunicacion fluida a través de DISCORD, grupo de WhatsApp 
 
 ## PRINCIPALES ITEMS ABORDADOS SPRINT 01
-Se acordó borrar las ramas del año 2022.
-Cada uno deberá posicionarse en la rama E-comnerce-Desarrollo y de ahí crear su rama para ir trabajando de forma individual.
-El proyecto de Angular ya está creado. 
-Alejandro realizará el diseño de los componentes según el proyecto anterior.
-Se asignará quién hace cada tarea dentro  del trabajo.
-Cada uno subirá un componente hasta el 1 de mayo, luego se reasignaran las tareas de quienes no hayan participado.
-Planteamos la necesidad de que todos tengan instalada la última versión de nodejs, typescript y angular para avanzar en el desarrollo. 
-De acuerdo a esto y las historias de usuarios planteadas vamos a definir las tareas.
+* Se acordó borrar las ramas del año 2022.
+* Cada uno deberá posicionarse en la rama E-comnerce-Desarrollo y de ahí crear su rama para ir trabajando de forma individual.
+* El proyecto de Angular ya está creado. 
+* Alejandro realizará el diseño de los componentes según el proyecto anterior.
+* Se asignará quién hace cada tarea dentro  del trabajo.
+* Cada uno subirá un componente hasta el 1 de mayo, luego se reasignaran las tareas de quienes no hayan participado.
+* Planteamos la necesidad de que todos tengan instalada la última versión de nodejs, typescript y angular para avanzar en el desarrollo. 
+* De acuerdo a esto y las historias de usuarios planteadas vamos a definir las tareas.
 
 
 # SPRINT 02
 Fecha Inicio = 08/05/2023 -  Fecha de Fin = 21/05/2023 
 ## Requerimientos
 ### Frontend 
-Construir un frontend dinámico. Por ello, se requiere crear servicios que provean los datos a los componentes. Para lograrlo, los servicios deben  consumir una API Rest de prueba (Ej. https://www.npmjs.com/package/json-server).
-Crear servicios que consuman un API Rest de prueba. Para realizar las peticiones http, utilizar el servicio de HttpClient. 
-Inyectar a los componentes los correspondientes servicios a fin de que los componentes puedan acceder a los datos y mostrarlos en pantalla. Incluye enlace de datos (Data binding).
-Incorporar la programación reactiva (asincrónica) mediante observables para la comunicación entre servicios y componentes.
+* Construir un frontend dinámico. Por ello, se requiere crear servicios que provean los datos a los componentes. Para lograrlo, los servicios deben  consumir una API Rest de prueba (Ej. https://www.npmjs.com/package/json-server).
+* Crear servicios que consuman un API Rest de prueba. Para realizar las peticiones http, utilizar el servicio de HttpClient. 
+* Inyectar a los componentes los correspondientes servicios a fin de que los componentes puedan acceder a los datos y mostrarlos en pantalla. Incluye enlace de datos (Data binding).
+* Incorporar la programación reactiva (asincrónica) mediante observables para la comunicación entre servicios y componentes.
 ### Backend
-Establecer el modelo de base de datos del primer sprint en Django usando clases.
-Establecer el sistema de usuarios en Django-Admin (registro, login y roles)
-Crear un ABM (CRUD) de productos/servicios utilizando el panel de control de Dj
+* Establecer el modelo de base de datos del primer sprint en Django usando clases.
+* Establecer el sistema de usuarios en Django-Admin (registro, login y roles)
+* Crear un ABM (CRUD) de productos/servicios utilizando el panel de control de Dj
 
 ## Planning 
 El Sprint 02 se organizo a lo largo de 3 reuniones:
 ###  Primera Reunión
 Fecha: 13/05/2023
-Se reorganiza el [equipo de trabajo](https://github.com/ElAlef/ProyectoFullstack/wiki/Scrum-Team-2023), de común acuerdo entre los integrantes activos.
-Subir proyecto Django al repositorio remoto.
-Dividir tarea front - back end
-Dejar registro en la Wiki del proyecto
-Revisar historias de usuario
-Comunicacion fluida a través de Discord y WhatsApp 
+* Se reorganiza el [equipo de trabajo](https://github.com/ElAlef/ProyectoFullstack/wiki/Scrum-Team-2023), de común acuerdo entre los integrantes activos.
+* Subir proyecto Django al repositorio remoto.
+* Dividir tarea front - back end
+* Dejar registro en la Wiki del proyecto
+* Revisar historias de usuario
+* Comunicacion fluida a través de Discord y WhatsApp 
 
 ### Segunda Reunión
 Fecha: 17/05/2023
-Se verifica la conexión del proyecto con Django.
-Se revisa el diagrama relacional de la base de datos y se establecen nuevas funcionalidades, con Django. 
+* Se verifica la conexión del proyecto con Django.
+* Se revisa el diagrama relacional de la base de datos y se establecen nuevas funcionalidades, con Django. 
 
 ### Tercera Reunión
 Fecha: 20/05/2023
