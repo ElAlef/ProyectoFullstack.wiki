@@ -74,11 +74,11 @@ Fecha Inicio = 22/05/2023 -  Fecha de Fin = 04/06/2023
 ## Planning 
 El Sprint 3 se organiza a lo largo de 3 reuniones:
 ### Primera Reunión
-Fecha: 27/04/2023
-Se trata el tema de la reestructuración del Proyecto Turnero Web, usando Angular,  para lo cual, se acuerda:
-Transformar la plantilla web estática en HTML (el index.html) y CSS en una SPA en Angular.
-Crear los Módulos y componentes (Layouts/Shared y Pages/componentes, por ejemplo) con sus componentes correspondientes por ejemplo HOME, REGISTRO, LOGIN, QUIENES SOMOS, RECORRIDOS. Cada HTML podrá convertirse en un nuevo componente.
-Incorporar la navegabilidad de la aplicación mediante Routing con Angular.
-Actualizar en GitHub
+### Fecha: 27/04/2023
+* Se trata el tema de la reestructuración del Proyecto Turnero Web, usando Angular,  para lo cual, se acuerda:
+* Transformar la plantilla web estática en HTML (el index.html) y CSS en una SPA en Angular.
+* Crear los Módulos y componentes (Layouts/Shared y Pages/componentes, por ejemplo) con sus componentes correspondientes por ejemplo HOME, REGISTRO, LOGIN, QUIENES SOMOS, RECORRIDOS. Cada HTML podrá convertirse en un nuevo componente.
+* Incorporar la navegabilidad de la aplicación mediante Routing con Angular.
+* Actualizar en GitHub
 ## COMUNICACION
 Comunicacion fluida a través de DISCORD, grupo de WhatsApp 
