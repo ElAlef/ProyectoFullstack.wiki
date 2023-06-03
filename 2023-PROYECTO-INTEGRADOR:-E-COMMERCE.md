@@ -80,5 +80,18 @@ El Sprint 3 se organiza a lo largo de 3 reuniones:
 * Crear los Módulos y componentes (Layouts/Shared y Pages/componentes, por ejemplo) con sus componentes correspondientes por ejemplo HOME, REGISTRO, LOGIN, QUIENES SOMOS, RECORRIDOS. Cada HTML podrá convertirse en un nuevo componente.
 * Incorporar la navegabilidad de la aplicación mediante Routing con Angular.
 * Actualizar en GitHub
+### Segunda Reunión
+### Fecha: 03/06/2023
+### Fronend:
+*Se trata el tema de la conexión con el backend para el registro e inicio de sesión.
+*Conexión con el Conexión con backend para almacenar los datos de los servicios y detalles en la DB a través del modelo en Django.  
+### Backend:
+*Definición de la Api Rest y los end points necesarios para las funcionalidades de:
+*Registro de usuarios.
+*Login de usuarios.
+*Registro/Alta servicios
+*Los datos serán consumidos desde la Base de datos MySQL.
+*Token validación del login con JWT.
+
 ## COMUNICACION
 Comunicacion fluida a través de DISCORD, grupo de WhatsApp 
