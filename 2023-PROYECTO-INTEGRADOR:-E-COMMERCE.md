@@ -72,7 +72,7 @@ Se revisan y acuerdan cambios y actualizaciones a subir en la rama principal del
 #  Sprint 03
 Fecha Inicio = 22/05/2023 -  Fecha de Fin = 04/06/2023 
 ## Planning 
-El Sprint 3 se organiza a lo largo de 3 reuniones:
+El Sprint 2 se organiza a lo largo de 2 reuniones:
 ### Primera Reunión
 ### Fecha: 27/04/2023
 * Se trata el tema de la reestructuración del Proyecto Turnero Web, usando Angular,  para lo cual, se acuerda:
