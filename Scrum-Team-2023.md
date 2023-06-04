@@ -20,8 +20,11 @@ información de contacto: veronievasguardia@gmail.com
 Rol: Administrador / Desarrollador
 Responsabilidades: Organización, gestión, desarrollo y mantenimiento del 
 software.
-información de contacto: natalialamia@yahoo.com.ar
+información de contacto:: natalialamia@yahoo.com.ar
 
-
-
+# Silvana Barea
+Rol: Administrador / Desarrollador
+Responsabilidades: Organización, gestión, desarrollo y mantenimiento del 
+software.
+información de contacto:silvanahousseini@gmail.com
 
