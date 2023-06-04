@@ -81,7 +81,7 @@ El Sprint 2 se organiza a lo largo de 2 reuniones:
 * Incorporar la navegabilidad de la aplicación mediante Routing con Angular.
 * Actualizar en GitHub
 ### Segunda Reunión
-### Fecha: 03/06/2023
+### Fecha: 02/06/2023
 ### Fronend:
 Se trata el tema de la conexión con el backend para el registro e inicio de sesión.
 Conexión con el Conexión con backend para almacenar los datos de los servicios y detalles en la DB a través del modelo en Django.  
