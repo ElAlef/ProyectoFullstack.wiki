@@ -114,3 +114,6 @@ Fecha Inicio = 05/06/2023 -  Fecha de Fin = 18/06/2023
 El Sprint 04 se organiza a lo largo de 2 reuniones:
 * Fecha: 10/06/2023
 * Fecha: 
+
+## COMUNICACION
+Comunicacion fluida a través de DISCORD, grupo de WhatsApp
