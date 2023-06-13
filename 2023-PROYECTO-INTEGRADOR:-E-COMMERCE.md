@@ -72,7 +72,7 @@ Se revisan y acuerdan cambios y actualizaciones a subir en la rama principal del
 #  Sprint 03
 Fecha Inicio = 22/05/2023 -  Fecha de Fin = 04/06/2023 
 ## Planning 
-El Sprint 2 se organiza a lo largo de 2 reuniones:
+El Sprint 03 se organiza a lo largo de 2 reuniones:
 ### Primera Reunión
 ### Fecha: 27/04/2023
 * Se trata el tema de la reestructuración del Proyecto Turnero Web, usando Angular,  para lo cual, se acuerda:
@@ -95,3 +95,22 @@ Conexión con el Conexión con backend para almacenar los datos de los servicios
 
 ## COMUNICACION
 Comunicacion fluida a través de DISCORD, grupo de WhatsApp 
+
+# Sprint 04
+Fecha Inicio = 05/06/2023 -  Fecha de Fin = 18/06/2023
+
+## Requerimientos  Incremento del producto:
+* Funcionalidades completas (front + back integrado)
+* Tablero de control para usuarios: Mostrar catálogo (mínimo 3 productos o servicios o suscripción). 
+* Seleccionar para comprar. 
+* Simular Pago con API Mercado Pago o similar https://www.mercadopago.com.ar/developers/es/docs#online-payments
+* Tablero de control administrador CRUD básico funcional de producto y cliente.
+* Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki.
+* Actualizado todo el proyecto en GitHub como respaldo 
+* Demo final en video con participación de todo el equipo describiendo todas las funcionalidades. (quien no explique en el mismo alguna de las funcionalidades/código/gestión del proyecto, no será tenido en cuenta para calificación)
+* OPCIONAL: Sitio publicado en Servidor
+
+## Reuniones:
+El Sprint 04 se organiza a lo largo de 2 reuniones:
+Fecha: 10/06/2023
+Fecha: 
